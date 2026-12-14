@@ -1,4 +1,3 @@
-/* ===== Reset & Base ===== */
 * {
     margin: 0;
     padding: 0;
@@ -14,25 +13,23 @@ body {
     line-height: 1.5;
 }
 
-.container {
+.container, .result-container {
     max-width: 700px;
     margin: 0 auto;
-    background: #ffffff;
+    background: #fff;
     border: 1px solid #c5cdd8;
     border-radius: 4px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
-/* ===== Header ===== */
-header {
-    background: #0a2f84;
-    color: #ffffff;
+header, .result-header {
     padding: 22px 28px;
+    background: #0a2f84;
+    color: #fff;
     border-bottom: 4px solid #003d7e;
 }
 
 header h1 {
-    font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 1.55rem;
     font-weight: 700;
     margin-bottom: 4px;
@@ -40,30 +37,28 @@ header h1 {
 }
 
 .subtitle {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    font-size: 0.88rem;
+    font: 0.88rem 'Segoe UI', Arial, sans-serif;
     color: #a0aec0;
 }
 
-/* ===== Form ===== */
 form {
     padding: 28px 28px 24px;
-    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    font-family: 'Segoe UI', Arial, sans-serif;
 }
 
 fieldset {
-    border: 1px solid #d0d7e2;
-    border-radius: 3px;
     padding: 18px 18px 8px;
     margin-bottom: 22px;
     background: #fafbfd;
+    border: 1px solid #d0d7e2;
+    border-radius: 3px;
 }
 
 legend {
-    font-weight: 600;
-    color: #1a365d;
     padding: 0 8px;
+    color: #1a365d;
     font-size: 0.95rem;
+    font-weight: 600;
     letter-spacing: 0.2px;
 }
 
@@ -74,9 +69,9 @@ legend {
 label {
     display: block;
     margin-bottom: 5px;
-    font-weight: 600;
-    font-size: 0.9rem;
     color: #2d3748;
+    font-size: 0.9rem;
+    font-weight: 600;
 }
 
 .required {
@@ -92,33 +87,27 @@ textarea {
     padding: 9px 12px;
     border: 1px solid #a0aec0;
     border-radius: 3px;
-    font-size: 0.92rem;
-    font-family: 'Segoe UI', Arial, sans-serif;
     background: #fff;
     color: #2d3748;
+    font: 0.92rem 'Segoe UI', Arial, sans-serif;
     transition: border-color 0.2s;
 }
 
-input:focus,
-select:focus,
-textarea:focus {
+input:focus, select:focus, textarea:focus {
     outline: none;
     border-color: #2b6cb0;
     box-shadow: 0 0 0 2px rgba(43, 108, 176, 0.15);
 }
 
-input.error,
-select.error,
-textarea.error {
+input.error, select.error, textarea.error {
     border-color: #c53030;
     background: #fff5f5;
 }
 
-/* Radio buttons */
 .radio-group {
     display: flex;
-    gap: 22px;
     flex-wrap: wrap;
+    gap: 22px;
     margin-top: 4px;
 }
 
@@ -126,73 +115,66 @@ textarea.error {
     display: flex;
     align-items: center;
     gap: 6px;
-    font-weight: 400;
-    font-size: 0.92rem;
-    cursor: pointer;
     color: #2d3748;
+    font-size: 0.92rem;
+    font-weight: 400;
+    cursor: pointer;
 }
 
-.radio-label input[type="radio"] {
+.radio-label input {
     width: auto;
     margin: 0;
-    cursor: pointer;
     accent-color: #2b6cb0;
 }
 
-/* Checkbox */
 .checkbox-label {
     display: flex;
     align-items: flex-start;
     gap: 10px;
-    font-weight: 400;
-    font-size: 0.9rem;
-    cursor: pointer;
-    line-height: 1.45;
     color: #2d3748;
+    font-size: 0.9rem;
+    font-weight: 400;
+    line-height: 1.45;
+    cursor: pointer;
 }
 
-.checkbox-label input[type="checkbox"] {
+.checkbox-label input {
     width: auto;
     margin-top: 3px;
-    cursor: pointer;
     accent-color: #2b6cb0;
+    cursor: pointer;
 }
 
-/* Error messages */
 .error-msg {
     display: block;
+    min-height: 16px;
+    margin-top: 3px;
     color: #c53030;
     font-size: 0.8rem;
-    margin-top: 3px;
-    min-height: 16px;
 }
 
-/* Buttons */
 .form-actions {
     display: flex;
     gap: 12px;
     margin-top: 8px;
 }
 
-.btn-submit,
-.btn-reset {
+.btn-submit, .btn-reset {
     flex: 1;
     padding: 11px 18px;
     border: none;
     border-radius: 3px;
-    font-size: 0.95rem;
-    font-weight: 600;
-    font-family: 'Segoe UI', Arial, sans-serif;
+    font: 600 0.95rem 'Segoe UI', Arial, sans-serif;
     cursor: pointer;
     transition: background 0.2s;
 }
 
-.btn-submit {
+.btn-submit, .back-link {
     background: #2b6cb0;
-    color: #ffffff;
+    color: #fff;
 }
 
-.btn-submit:hover {
+.btn-submit:hover, .back-link:hover {
     background: #1a4f8a;
 }
 
@@ -211,15 +193,14 @@ textarea.error {
     background: #e2e8f0;
 }
 
-/* Success box */
 .success-box {
     margin: 28px;
     padding: 24px;
     background: #f0fff4;
     border: 1px solid #9ae6b4;
     border-radius: 3px;
-    text-align: center;
     color: #276749;
+    text-align: center;
     font-family: 'Segoe UI', Arial, sans-serif;
 }
 
@@ -228,21 +209,14 @@ textarea.error {
     font-size: 1.25rem;
 }
 
-/* ===== Result page (process.php) ===== */
 .result-container {
-    max-width: 700px;
     margin: 40px auto;
-    background: #ffffff;
-    border: 1px solid #c5cdd8;
-    border-radius: 4px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
 .result-header {
     background: #276749;
-    color: #ffffff;
+    border-bottom-color: #38a169;
     padding: 20px 28px;
-    border-bottom: 4px solid #38a169;
 }
 
 .result-header.error-header {
@@ -251,14 +225,12 @@ textarea.error {
 }
 
 .result-header h1 {
-    font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 1.4rem;
     margin-bottom: 2px;
 }
 
 .result-header p {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    font-size: 0.88rem;
+    font: 0.88rem 'Segoe UI', Arial, sans-serif;
     opacity: 0.9;
 }
 
@@ -269,21 +241,20 @@ textarea.error {
 
 .result-table {
     width: 100%;
-    border-collapse: collapse;
     margin-top: 6px;
+    border-collapse: collapse;
     font-size: 0.93rem;
 }
 
-.result-table th,
-.result-table td {
+.result-table th, .result-table td {
     padding: 11px 14px;
     text-align: left;
     border-bottom: 1px solid #e2e8f0;
 }
 
 .result-table th {
-    background: #f7fafc;
     width: 34%;
+    background: #f7fafc;
     color: #4a5568;
     font-weight: 600;
 }
@@ -296,53 +267,41 @@ textarea.error {
     display: inline-block;
     margin-top: 22px;
     padding: 9px 18px;
-    background: #2b6cb0;
-    color: #ffffff;
-    text-decoration: none;
     border-radius: 3px;
-    font-weight: 600;
+    text-decoration: none;
     font-size: 0.9rem;
-}
-
-.back-link:hover {
-    background: #1a4f8a;
+    font-weight: 600;
 }
 
 .error-list {
-    list-style: none;
     padding: 0;
+    list-style: none;
 }
 
 .error-list li {
-    background: #fff5f5;
-    color: #9b2c2c;
     padding: 10px 14px;
     margin-bottom: 7px;
-    border-radius: 3px;
+    background: #fff5f5;
+    color: #9b2c2c;
     border-left: 3px solid #e53e3e;
+    border-radius: 3px;
     font-size: 0.9rem;
 }
 
-/* Responsive */
 @media (max-width: 600px) {
     body {
         padding: 16px 10px;
     }
-
     header h1 {
         font-size: 1.3rem;
     }
-
     form {
         padding: 18px 16px 16px;
     }
-
-    .form-actions {
+    .form-actions, .radio-group {
         flex-direction: column;
     }
-
     .radio-group {
-        flex-direction: column;
         gap: 8px;
     }
 }
