@@ -5,131 +5,125 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Online Registration</title>
     <link rel="stylesheet" href="style.css">
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Student Online Registration</h1>
-            <p class="subtitle">Please fill in all required fields to register</p>
-        </header>
+<div class="container">
+    <header>
+        <h1>Student Online Registration</h1>
+        <p class="subtitle">Please fill in all required fields to register</p>
+    </header>
 
-        <form id="registrationForm" action="process.php" method="POST" novalidate>
-            <!-- Personal Information -->
-            <fieldset>
-                <legend>Personal Information</legend>
+    <form id="registrationForm" action="process.php" method="POST" novalidate>
+        <fieldset>
+            <legend>Personal Information</legend>
 
-                <div class="form-group">
-                    <label for="fullnameName">Full Name <span class="required">*</span></label>
-                    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
-                    <span class="error-msg" id="fullNameError"></span>
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Email Address <span class="required">*</span></label>
-                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
-                    <span class="error-msg" id="emailError"></span>
-                </div>
-
-                <div class="form-group">
-                    <label for="phone">Phone Number <span class="required">*</span></label>
-                    <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
-                    <span class="error-msg" id="phoneError"></span>
-                </div>
-
-                <div class="form-group">
-                    <label for="usn">USN (University Seat Number) <span class="required">*</span></label>
-                    <input type="text" id="usn" name="usn" placeholder="e.g. 1BI24CS001" required>
-                    <span class="error-msg" id="usnError"></span>
-                </div>
-
-                <div class="form-group">
-                    <label>Gender <span class="required">*</span></label>
-                    <div class="radio-group">
-                        <label class="radio-label">
-                            <input type="radio" name="gender" value="Male" required>
-                            Male
-                        </label>
-                        <label class="radio-label">
-                            <input type="radio" name="gender" value="Female">
-                            Female
-                        </label>
-                        <label class="radio-label">
-                            <input type="radio" name="gender" value="Other">
-                            Other
-                        </label>
-                    </div>
-                    <span class="error-msg" id="genderError"></span>
-                </div>
-            </fieldset>
-
-            <!-- Academic Information -->
-            <fieldset>
-                <legend>Academic Information</legend>
-
-                <div class="form-group">
-                    <label for="course">Course / Program <span class="required">*</span></label>
-                    <select id="course" name="course" required>
-                        <option value="">-- Select Course --</option>
-                        <option value="B.E. Computer Science">B.E. Computer Science</option>
-                        <option value="B.E. Information Science">B.E. Information Science</option>
-                        <option value="B.E. Electronics">B.E. Electronics &amp; Communication</option>
-                        <option value="B.E. Mechanical">B.E. Mechanical</option>
-                        <option value="B.E. Civil">B.E. Civil</option>
-                        <option value="MBA">MBA</option>
-                        <option value="MCA">MCA</option>
-                        <option value="M.Tech">M.Tech</option>
-                    </select>
-                    <span class="error-msg" id="courseError"></span>
-                </div>
-
-                <div class="form-group">
-                    <label for="semester">Semester <span class="required">*</span></label>
-                    <select id="semester" name="semester" required>
-                        <option value="">-- Select Semester --</option>
-                        <option value="1">1st Semester</option>
-                        <option value="2">2nd Semester</option>
-                        <option value="3">3rd Semester</option>
-                        <option value="4">4th Semester</option>
-                        <option value="5">5th Semester</option>
-                        <option value="6">6th Semester</option>
-                        <option value="7">7th Semester</option>
-                        <option value="8">8th Semester</option>
-                    </select>
-                    <span class="error-msg" id="semesterError"></span>
-                </div>
-            </fieldset>
-
-            <!-- Additional Information -->
-            <fieldset>
-                <legend>Additional Information</legend>
-
-                <div class="form-group">
-                    <label for="address">Address</label>
-                    <textarea id="address" name="address" rows="4" placeholder="Enter your permanent address"></textarea>
-                </div>
-
-                <div class="form-group">
-                    <label class="checkbox-label">
-                        <input type="checkbox" id="terms" name="terms" value="accepted" required>
-                        I agree to the terms and conditions and confirm that the information provided is accurate. <span class="required">*</span>
-                    </label>
-                    <span class="error-msg" id="termsError"></span>
-                </div>
-            </fieldset>
-
-            <div class="form-actions">
-                <button type="submit" id="submitBtn" class="btn-submit">Submit Registration</button>
-                <button type="reset" class="btn-reset">Reset Form</button>
+            <div class="form-group">
+                <label for="fullName">Full Name <span class="required">*</span></label>
+                <input type="text" id="fullName" name="fullName"
+                    placeholder="Enter your full name" required>
+                <span class="error-msg" id="fullNameError"></span>
             </div>
-        </form>
 
-        <div id="successMessage" class="success-box" style="display:none;">
-            <h2>Registration Successful!</h2>
-            <p>Your details have been submitted. You will be redirected shortly...</p>
+            <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input type="email" id="email" name="email"
+                    placeholder="example@email.com" required>
+                <span class="error-msg" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone"
+                    placeholder="10-digit mobile number" required>
+                <span class="error-msg" id="phoneError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="usn">USN (University Seat Number) <span class="required">*</span></label>
+                <input type="text" id="usn" name="usn"
+                    placeholder="e.g. 1BI24CS001" required>
+                <span class="error-msg" id="usnError"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Gender <span class="required">*</span></label>
+                <div class="radio-group">
+                    <label class="radio-label"><input type="radio" name="gender" value="Male" required> Male</label>
+                    <label class="radio-label"><input type="radio" name="gender" value="Female"> Female</label>
+                    <label class="radio-label"><input type="radio" name="gender" value="Other"> Other</label>
+                </div>
+                <span class="error-msg" id="genderError"></span>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Academic Information</legend>
+            <div class="form-group">
+                <label for="course">Course / Program <span class="required">*</span></label>
+                <select id="course" name="course" required>
+                    <option value="">-- Select Course --</option>
+                    <option value="B.E. Computer Science">B.E. Computer Science</option>
+                    <option value="B.E. Information Science">B.E. Information Science</option>
+                    <option value="B.E. Electronics">B.E. Electronics &amp; Communication</option>
+                    <option value="B.E. Mechanical">B.E. Mechanical</option>
+                    <option value="B.E. Civil">B.E. Civil</option>
+                    <option value="MBA">MBA</option>
+                    <option value="MCA">MCA</option>
+                    <option value="M.Tech">M.Tech</option>
+                </select>
+                <span class="error-msg" id="courseError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="semester">Semester <span class="required">*</span></label>
+                <select id="semester" name="semester" required>
+                    <option value="">-- Select Semester --</option>
+                    <option value="1">1st Semester</option>
+                    <option value="2">2nd Semester</option>
+                    <option value="3">3rd Semester</option>
+                    <option value="4">4th Semester</option>
+                    <option value="5">5th Semester</option>
+                    <option value="6">6th Semester</option>
+                    <option value="7">7th Semester</option>
+                    <option value="8">8th Semester</option>
+                </select>
+                <span class="error-msg" id="semesterError"></span>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+            <div class="form-group">
+                <label for="address">Address</label>
+                <textarea id="address" name="address" rows="4"
+                    placeholder="Enter your permanent address"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="terms" name="terms"
+                        value="accepted" required>
+                    I agree to the terms and conditions and confirm that the information provided is accurate.
+                    <span class="required">*</span>
+                </label>
+                <span class="error-msg" id="termsError"></span>
+            </div>
+        </fieldset>
+
+        <div class="form-actions">
+            <button type="submit" id="submitBtn" class="btn-submit">Submit Registration</button>
+            <button type="reset" class="btn-reset">Reset Form</button>
         </div>
-    </div>
+    </form>
 
-    <script src="script.js"></script>
+    <div id="successMessage" class="success-box" style="display:none;">
+        <h2>Registration Successful!</h2>
+        <p>Your details have been submitted. You will be redirected shortly...</p>
+    </div>
+</div>
 </body>
 </html>
